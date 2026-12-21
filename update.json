@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/musegamesstudio/voidstar/releases/download/v1.0.1/voidstar-1.0.1.apk",
-  "sha256": "d1c1bf8dabe5714a0d40572cf50e4a9d7eb0e40f657d40c1bf9f8e573f5c2a7c",
-  "notes": "Orbital station fix: reliable exit, honest boon cards, phone-fit layout."
+  "versionCode": 3,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/musegamesstudio/voidstar/releases/download/v1.1.0/voidstar-1.1.0.apk",
+  "sha256": "bc8f8a8e0e857c04c53c9bea5cc8635d7cabcc6b3c5d868edc617402c146f46c",
+  "notes": "Big update: WRAITH hull, new weapons and modules, new enemies, LEVIATHAN boss, weapon evolutions, Second Screen and gamepad improvements."
 }
