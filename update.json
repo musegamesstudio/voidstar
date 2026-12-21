@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/musegamesstudio/voidstar/releases/download/v1.0.0/voidstar-1.0.0.apk",
-  "sha256": "72718a0bc8b1721740901dacc7122dfd3f1812729997c5cba28b91f1505f5992",
-  "notes": "First release."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/musegamesstudio/voidstar/releases/download/v1.0.1/voidstar-1.0.1.apk",
+  "sha256": "d1c1bf8dabe5714a0d40572cf50e4a9d7eb0e40f657d40c1bf9f8e573f5c2a7c",
+  "notes": "Orbital station fix: reliable exit, honest boon cards, phone-fit layout."
 }
