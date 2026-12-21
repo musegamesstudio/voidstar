@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/musegamesstudio/voidstar/releases/download/v1.1.0/voidstar-1.1.0.apk",
-  "sha256": "bc8f8a8e0e857c04c53c9bea5cc8635d7cabcc6b3c5d868edc617402c146f46c",
-  "notes": "Big update: WRAITH hull, new weapons and modules, new enemies, LEVIATHAN boss, weapon evolutions, Second Screen and gamepad improvements."
+  "versionCode": 4,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/musegamesstudio/voidstar/releases/download/v1.1.1/voidstar-1.1.1.apk",
+  "sha256": "d2c15cd6c859bf21f3787581cf0ac5eec7097856475d9fbf5622263241d84e57",
+  "notes": "Fixes full gamepad navigation on every menu and overlay and adds a localStorage relay fallback so the second-screen tactical dashboard shows live stats and the star chart."
 }
